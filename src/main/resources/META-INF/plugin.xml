@@ -1,0 +1,32 @@
+<idea-plugin>
+    <id>com.example.memory-calculator</id>
+    <name>Memory Calculator</name>
+    <version>1.0.0</version>
+    <vendor email="support@example.com" url="https://www.example.com">Example</vendor>
+
+    <description><![CDATA[
+        Simple plugin that estimates memory usage in Java and Kotlin code.
+    ]]></description>
+
+    <change-notes><![CDATA[
+        Initial version with basic memory calculation.
+    ]]></change-notes>
+
+    <idea-version since-build="241"/>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.java</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+    </extensions>
+
+    <actions>
+        <action id="MemoryCalculator.Action"
+                class="com.example.memorycalculator.MemoryCalculatorAction"
+                text="Calculate Memory Usage"
+                description="Estimate memory usage of selected code">
+            <add-to-group group-id="EditorPopupMenu" anchor="first"/>
+            <add-to-group group-id="CodeMenu" anchor="first"/>
+        </action>
+    </actions>
+</idea-plugin>
