@@ -30,7 +30,7 @@ class MemoryCalculatorAction : AnAction("Calculate Memory Usage") {
      *    сначала пробуем PsiMethod, затем PsiClass, иначе используем весь файл.
      * 3. Вызываем [calculateMemoryUsage] и выводим результат в окно.
      *
-     * Бросаем любые исключения в catch и показываем пользователю ошибку.
+     * Бросаем любые исключения в catch и показываем пользователю ошибку
      */
     override fun actionPerformed(e: AnActionEvent) {
         val project = e.project ?: return
